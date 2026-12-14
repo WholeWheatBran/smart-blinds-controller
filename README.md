@@ -33,5 +33,11 @@ I used Sinric to connect the ESP8266 to my Google Home, allowing me fast easy vo
 ## Mechanical Design & CAD
 All CAD files are in `/cad`. The main assembly file reflects the final V1 build, with unused parts hidden in the model tree rather than deleted. I initially had all spacers printed, but I ended up only needing to use two of them, as the cover secures together the entire assembly once mounted to the wall. It also makes assembly much, much easier to not use the hidden spacers. I printed all parts in PLA.
 ## Firmware & Setup
+### Firmware
+1. Open `/firmware/blinds1.ino` in the **Arduino IDE** (targeting your **ESP8266 NodeMCU** board).
+2. Install the required libraries via the Arduino IDE **Library Manager** (e.g., `AccelStepper`, `SinricPro`, and `EEPROM`).
+3. Update your Wi-Fi and Sinric Pro credentials in the sketch before uploading.
+4. Flash the firmware to the ESP8266 over USB.
+### Assembly & Setup
 
 ## Design Iterations, Lessons Learned, V2 Roadmap
