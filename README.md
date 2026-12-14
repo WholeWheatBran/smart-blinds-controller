@@ -18,6 +18,7 @@ I used Sinric to connect the ESP8266 to my Google Home, allowing me fast easy vo
 - **1x ULN2003 Driver Board** – Stepper motor driver interface
 - **1x 9V Power Supply** – Wall adapter for extra torque margin *(note: the 28BYJ-48 and ULN2003 are nominally 5V parts)*
 - **4x 6701-2RS Deep Groove Ball Bearings** – Z2, 12mm × 18mm × 4mm
+- **1x 110mm GT-2 Timing Belt 6mm Width 2mm Pitch** – For connecting the motor output gear to the spool gear
 - **3D-Printed Parts** – Hollow-core spool, frame, cover, spacers, and mounting bracket (files in `/cad`)
 - **Misc. Hardware** – Dupont wires, M3 heat inserts, M3 screws, and mounting fasteners to attach to your wall
 ## Wiring & Pinout
