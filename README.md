@@ -19,8 +19,7 @@ I used Sinric to connect the ESP8266 to my Google Home, allowing me fast easy vo
 - **1x 9V Power Supply** – Wall adapter for extra torque margin *(note: the 28BYJ-48 and ULN2003 are nominally 5V parts)*
 - **4x 6701-2RS Deep Groove Ball Bearings** – Z2, 12mm × 18mm × 4mm
 - **3D-Printed Parts** – Hollow-core spool, frame, cover, spacers, and mounting bracket (files in `/cad`)
-- **Misc. Hardware** – Dupont wires, M3 heat inserts, screws, and mounting fasteners
-## Wiring & Pinout
+- **Misc. Hardware** – Dupont wires, M3 heat inserts, M3 screws, and mounting fasteners to attach to your wall
 ## Wiring & Pinout
 ### ESP8266 NodeMCU to ULN2003 Driver
 - **D1 (GPIO 5)** → **IN1**
@@ -32,12 +31,14 @@ I used Sinric to connect the ESP8266 to my Google Home, allowing me fast easy vo
 - **9V Negative (-):** Connect to both the ULN2003 **`-` (`GND`)** pin and the ESP8266 **`GND`** pin.
 ## Mechanical Design & CAD
 All CAD files are in `/cad`. The main assembly file reflects the final V1 build, with unused parts hidden in the model tree rather than deleted. I initially had all spacers printed, but I ended up only needing to use two of them, as the cover secures together the entire assembly once mounted to the wall. It also makes assembly much, much easier to not use the hidden spacers. I printed all parts in PLA.
-## Firmware & Setup
+## Firmware, Assembly, Setup
 ### Firmware
 1. Open `/firmware/blinds1.ino` in the **Arduino IDE** (targeting your **ESP8266 NodeMCU** board).
 2. Install the required libraries via the Arduino IDE **Library Manager** (e.g., `AccelStepper`, `SinricPro`, and `EEPROM`).
 3. Update your Wi-Fi and Sinric Pro credentials in the sketch before uploading.
 4. Flash the firmware to the ESP8266 over USB.
-### Assembly & Setup
+### Assembly
+
+### Setup
 
 ## Design Iterations, Lessons Learned, V2 Roadmap
