@@ -17,9 +17,9 @@ Process to set:
 // --- WIFI & SINRIC PRO CREDENTIALS ---
 #define WIFI_SSID         "ADD WIFI NAME HERE, KEEP QUOTES"
 #define WIFI_PASS         "ADD WIFI PASSWORD HERE, KEEP QUOTES"
-#define APP_KEY           "ADD SINRIC APP KEY"      
-#define APP_SECRET        "ADD SINRIC APP SECRET"   
-#define SWITCH_ID         "ADD SINRIC SWITCH ID"    
+#define APP_KEY           "ADD SINRIC APP KEY, KEEP QUOTES"      
+#define APP_SECRET        "ADD SINRIC APP SECRET, KEEP QUOTES"   
+#define SWITCH_ID         "ADD SINRIC SWITCH ID, KEEP QUOTES"    
 
 // --- STEPPER SETUP ---
 const int IN1 = D1;
